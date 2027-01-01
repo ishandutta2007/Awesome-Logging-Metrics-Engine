@@ -98,3 +98,12 @@ Star the repo if you find it useful!
 
 **Made for platform engineers, SREs, and observability architects evaluating logging and metrics engine infrastructure.**  
 Let's make logging and metrics choices more open, signal-aware, and honestly scoped.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Logging-Metrics-Engine&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Logging-Metrics-Engine_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Logging-Metrics-Engine_growth.svg">
+  </picture>
+</a>
