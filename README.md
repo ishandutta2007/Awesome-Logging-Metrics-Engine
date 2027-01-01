@@ -1,6 +1,6 @@
 # Awesome-Logging-Metrics-Engine
 
-# Top Logging & Metrics Engine Ecosystem
+## Top Logging & Metrics Engine Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Unified Telemetry Storage, Columnar Metrics Engines & Self-Hosted Observability Backends*  
