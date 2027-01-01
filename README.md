@@ -49,31 +49,31 @@ The global observability and log/metrics management market is estimated at **$25
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Elasticsearch](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
+- **[Elasticsearch](https://github.com/elastic/elasticsearch)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
   **Distributed search and analytics engine**—the open-source core beneath Elastic Observability. **Columnar metrics engine**: purpose-built for TSDS workloads, delivering **3.75 bytes per data point** and time-series queries **up to 160× faster** than earlier TSDS versions. **PromQL native**: metrics arrive via Prometheus Remote Write and are queryable with PromQL in Kibana. **Best for**: teams wanting logs and metrics in one engine with native PromQL.
 
-- **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   **Open-source observability visualization and dashboarding platform**—connects to Prometheus, Mimir, Loki, Elasticsearch, and dozens of other telemetry sources. **Best for**: teams wanting unified dashboards and alerting on top of self-hosted or cloud backends.
 
-- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
   **Cloud-native metrics and alerting toolkit**—CNCF graduated, Apache 2.0. **Pull-based model**: scrapes `/metrics` endpoints; local TSDB with ~1–2 bytes per sample and PromQL query engine. **Best for**: Kubernetes and microservices environments where dynamic workloads change constantly.
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   **High-performance columnar OLAP database**—widely adopted as a unified storage backend for high-volume logs, metrics, and traces with extreme compression and fast analytical queries. **Best for**: engineering teams building custom, high-throughput observability pipelines.
 
-- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
   **Log aggregation system**—the open-source engine beneath Grafana Cloud Logs. **Design**: label-indexed—indexes only metadata labels rather than full text, reducing storage costs and enabling affordable retention on object storage. **Best for**: teams already on Grafana wanting cost-efficient log storage.
 
-- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub_Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
   **OpenTelemetry-native observability platform**—backed by ClickHouse, unifying logs, metrics, traces, and exceptions in one store. **Best for**: teams wanting a unified OTel-native open-source alternative to Datadog/New Relic.
 
-- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub_Stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
   **Single-binary observability platform**—built in Rust with Parquet columnar storage, claiming **140× lower storage cost than Elasticsearch**. **Best for**: teams wanting logs, metrics, and traces in one lightweight binary with low storage overhead.
 
-- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub_Stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
   **Fast, cost-effective time-series database**—the open-source engine beneath VictoriaMetrics Cloud, Apache 2.0. **Architecture**: stateless components (`vminsert`, `vmselect`) suited to Kubernetes HPA, plus VictoriaLogs and `vmalert` in **~700 MB total** RAM. **Best for**: Kubernetes-native teams wanting high-cardinality metrics and logs with minimal resource usage.
 
-- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
   **Fast, lightweight log and metrics processor and forwarder**—CNCF graduated, written in C for high-throughput telemetry collection and routing to any backend. **Best for**: edge, Kubernetes DaemonSet, and high-volume telemetry ingestion pipelines.
 
 **Frameworks for building custom systems**: For **logs and metrics in one backend with native PromQL**, **Elastic Observability** provides a new columnar metrics engine delivering **3.75 bytes per data point** and queries up to **160× faster** than earlier TSDS—with PromQL working natively in Kibana . For **high-cardinality metrics with stateless Kubernetes-native components**, **VictoriaMetrics** provides the open-source engine beneath VictoriaMetrics Cloud . For **cost-efficient log storage on object storage**, **Grafana Loki** indexes only labels—accepting full-content scanning at query time . For **cloud-native metrics with PromQL**, **Prometheus** is the standard—accepting that long-term retention requires remote storage . **No open-source project matches Splunk's mature SIEM content ecosystem** or **Datadog's broad product range**—those are commercial platform capabilities .
@@ -112,3 +112,12 @@ Let's make logging and metrics choices more open, signal-aware, and honestly sco
 Thank you for exploring **Awesome Logging & Metrics Engine**! If this curated guide helped you evaluate observability platforms or open-source telemetry backends, please **star**, **fork**, and **share** this repository with your team.
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Logging-Metrics-Engine&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Logging-Metrics-Engine_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Logging-Metrics-Engine_growth.svg">
+  </picture>
+</a>
